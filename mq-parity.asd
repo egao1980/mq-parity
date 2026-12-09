@@ -1,7 +1,7 @@
 (defsystem "mq-parity"
   :version "0.2.0"
   :description "Interop canary: mq-protocol AMQP vs RabbitMQ and Kafka vs Redpanda"
-  :author "egao1980"
+  :author "Nikolai Matiushev"
   :license "MIT"
   :depends-on ("mq-protocol"
                (:version "mq-backend-amqp" "0.2.0")
